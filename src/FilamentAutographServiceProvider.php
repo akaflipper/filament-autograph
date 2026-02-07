@@ -15,6 +15,7 @@ class FilamentAutographServiceProvider extends PackageServiceProvider
 
     public static string $viewNamespace = 'filament-autograph';
 
+
     public function configurePackage(Package $package): void
     {
         $package
